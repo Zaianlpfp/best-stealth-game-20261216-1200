@@ -1,0 +1,40 @@
+/* VELVET HOUR page shell: a dark stage that centres the 1280x720 canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #07080f radial-gradient(1100px 620px at 50% 38%, #141830 0%, #07080f 62%);
+  color: #cfd4ea;
+  font-family: Georgia, "Times New Roman", serif;
+  min-height: 100vh;
+}
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 14px 10px 10px;
+  gap: 10px;
+}
+#game {
+  width: min(1280px, 98vw);
+  height: auto;
+  aspect-ratio: 1280 / 720;
+  background: #0a0c18;
+  border: 1px solid #2c3157;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 6px rgba(20, 24, 48, 0.35);
+  cursor: crosshair;
+}
+#hintbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 18px;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: #8b92b8;
+  user-select: none;
+}
+#hintbar b { color: #e8d9a0; font-weight: 600; }
